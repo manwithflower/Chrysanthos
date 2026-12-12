@@ -385,7 +385,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/GLZ02.webp",
     "sortOrder": 8
   },
   {
@@ -447,7 +447,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/GLZ04.webp",
     "sortOrder": 10
   },
   {
@@ -768,7 +768,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/KOR01.webp",
     "sortOrder": 22
   },
   {
@@ -1015,7 +1015,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP02.webp",
     "sortOrder": 32
   },
   {
@@ -1039,7 +1039,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP03.webp",
     "sortOrder": 33
   },
   {
@@ -1066,7 +1066,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP04.webp",
     "sortOrder": 34
   },
   {
@@ -1091,7 +1091,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP05.webp",
     "sortOrder": 35
   },
   {
@@ -1115,7 +1115,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP06.webp",
     "sortOrder": 36
   },
   {
@@ -1140,7 +1140,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP07.webp",
     "sortOrder": 37
   },
   {
@@ -1164,7 +1164,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP08.webp",
     "sortOrder": 38
   },
   {
@@ -1186,7 +1186,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP09.webp",
     "sortOrder": 39
   },
   {
@@ -1199,7 +1199,7 @@ window.MENU_ITEMS = [
       "en": "Rice Punch Shikhye 238ml"
     },
     "descriptions": {
-      "ko": "식혜",
+      "ko": "팔도 비락식혜 캔 238ml",
       "en": "A traditional, naturally sweet Korean dessert drink made from malted barley and cooked rice—refreshingly light with tender, soft rice grains at the bottom"
     },
     "price": 3.0,
@@ -1219,7 +1219,7 @@ window.MENU_ITEMS = [
       "en": "OKF Sparkling Water Watermelon 350ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "OKF 스파클링 수박 350ml",
       "en": ""
     },
     "price": 3.0,
@@ -1239,7 +1239,7 @@ window.MENU_ITEMS = [
       "en": "OKF Sparkling Water Lemon 350ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "OKF 스파클링 레몬 350ml",
       "en": ""
     },
     "price": 3.0,
@@ -1259,7 +1259,7 @@ window.MENU_ITEMS = [
       "en": "OKF Sparkling Water Melon 350ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "OKF 스파클링 멜론 350ml",
       "en": ""
     },
     "price": 3.0,
@@ -1279,7 +1279,7 @@ window.MENU_ITEMS = [
       "en": "OKF Sparkling Water Strawberry 350ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "OKF 스파클링 딸기 350ml",
       "en": ""
     },
     "price": 3.0,
@@ -1299,7 +1299,7 @@ window.MENU_ITEMS = [
       "en": "OKF Sparkling Ice Tea Peach 350ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "OKF 스파클링 복숭아 350ml",
       "en": ""
     },
     "price": 3.0,
@@ -1319,10 +1319,10 @@ window.MENU_ITEMS = [
       "en": "Milkis Yoghurt Soft Drink 250ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "롯데 밀키스 250ml",
       "en": ""
     },
-    "price": 3.0,
+    "price": 3.5,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
@@ -1339,10 +1339,10 @@ window.MENU_ITEMS = [
       "en": "Milkis Banana & Yoghurt Flavoured Carbonated Soft Drink 250ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "롯데 밀키스 바나나맛 250ml",
       "en": ""
     },
-    "price": 3.0,
+    "price": 3.5,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
@@ -1359,10 +1359,10 @@ window.MENU_ITEMS = [
       "en": "Milkis Melon Yoghurt Flavoured Carbonated Soft Drink 250ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "롯데 밀키스 멜론맛 250ml",
       "en": ""
     },
-    "price": 3.0,
+    "price": 3.5,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
@@ -1379,10 +1379,10 @@ window.MENU_ITEMS = [
       "en": "Milkis Strawberry Yoghurt Flavoured Carbonated Soft Drink 250ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "롯데 밀키스 딸기맛 250ml",
       "en": ""
     },
-    "price": 3.0,
+    "price": 3.5,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
@@ -1399,7 +1399,7 @@ window.MENU_ITEMS = [
       "en": "Welchs White Grape 355ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "농심 웰치스 청포도맛 355ml",
       "en": ""
     },
     "price": 4.5,
@@ -1419,7 +1419,7 @@ window.MENU_ITEMS = [
       "en": "Welchs Grape 355ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "농심 웰치스 포도맛 355ml",
       "en": ""
     },
     "price": 4.5,
@@ -1439,7 +1439,7 @@ window.MENU_ITEMS = [
       "en": "Welches Strawberry 355ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "농심 웰치스 딸기맛 355ml",
       "en": ""
     },
     "price": 4.5,
@@ -1459,7 +1459,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Kiwi Ade 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 키위에이드 230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1479,7 +1479,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Peach Iced Tea 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 복숭아 아이스티  230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1499,7 +1499,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Watermelon Ade 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 수박에이드 230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1519,7 +1519,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Green Grape Ade 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 청포도에이드 230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1539,7 +1539,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Lemon Ade Zero 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 레몬에이드 제로 슈가 230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1559,7 +1559,7 @@ window.MENU_ITEMS = [
       "en": "ICETALK Peach Iced Tea Zero 230ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "아이스톡 복숭아 아이스티 제로 슈가 230ml",
       "en": ""
     },
     "price": 5.0,
@@ -1579,7 +1579,7 @@ window.MENU_ITEMS = [
       "en": "Coca Cola Original 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "코카콜라 오리지날 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1599,7 +1599,7 @@ window.MENU_ITEMS = [
       "en": "Coca Cola Light 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "코카콜라 라이트 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1619,7 +1619,7 @@ window.MENU_ITEMS = [
       "en": "Coca Cola Zero 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "코카콜라 제로 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1639,7 +1639,7 @@ window.MENU_ITEMS = [
       "en": "Pepsi Twist Cola with Lemon 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "펩시 트위스트 레몬 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1659,7 +1659,7 @@ window.MENU_ITEMS = [
       "en": "Pepsi Twist Cola lemon Sugar Free 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "펩시 트위스트 레몬 제로 슈가 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1679,7 +1679,7 @@ window.MENU_ITEMS = [
       "en": "Fanta Lemonade Carbonated 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "환타 레몬에이드 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1699,7 +1699,7 @@ window.MENU_ITEMS = [
       "en": "Fanta Orangeade Carbonated 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "환타 오렌지에이드 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1719,7 +1719,7 @@ window.MENU_ITEMS = [
       "en": "Sprite Lemon Lime 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "스프라이트 330nl",
       "en": ""
     },
     "price": 2.0,
@@ -1739,7 +1739,7 @@ window.MENU_ITEMS = [
       "en": "Sprite Lemon Lime Zero Sugar 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "스프라이트 제로 슈가 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1759,7 +1759,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Pink Grapefruit 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 자몽 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1779,7 +1779,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Pomegranate 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 석류 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1799,7 +1799,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Orangeade Sugar Free 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 오렌지에이드 제로 슈가 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1819,7 +1819,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Lemon Soda Zero Sugar 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 레몬 제로 슈가 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1839,7 +1839,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Ginger Ale 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 진저에일 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1859,7 +1859,7 @@ window.MENU_ITEMS = [
       "en": "Schweppes Soda Water 330ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "슈웹스 탄산수 330ml",
       "en": ""
     },
     "price": 2.0,
@@ -1879,10 +1879,10 @@ window.MENU_ITEMS = [
       "en": "Water 500ml"
     },
     "descriptions": {
-      "ko": "",
+      "ko": "생수 500ml",
       "en": ""
     },
-    "price": 0.9,
+    "price": 0.6,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
