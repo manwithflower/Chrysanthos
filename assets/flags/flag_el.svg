@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="600" viewBox="0 0 900 600">
+  <title>flag_el.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="900" height="600" fill="#0d5eaf"/>
+    <path d="M166.667 0 L166.667 366.667 M0 166.667 L333.333 166.667 M333.333 100 L900 100 M333.333 233.333 L900 233.333 M0 366.667 L900 366.667 M0 500 L900 500" fill="none" stroke="#ffffff" stroke-width="66"/>
+  </g>
+</svg>

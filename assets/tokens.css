@@ -1,0 +1,57 @@
+/* Hallmark · theme: CHRYSANTHOS · shape: menu entry plus index · vibe: warm, inviting, clear, local · v3.0.0 */
+/* Critique: the cover image welcomes guests; the menu returns to a compact, photo-led list with clear prices. */
+:root {
+  color-scheme: light dark;
+  --color-paper: #f9f7f3;
+  --color-surface: #fffefa;
+  --color-surface-soft: #f1e3b8;
+  --color-ink: #2b2114;
+  --color-muted: #75695a;
+  --color-accent: #c49a2a;
+  --color-accent-ink: #3b2904;
+  --color-accent-text: #765609;
+  --color-dark: #231d15;
+  --color-dark-ink: #f4ead2;
+  --color-line: #d7c9ad;
+  --color-focus: #6b4e10;
+  --color-placeholder: #f5efdf;
+  --color-overlay: rgb(20 16 11 / 62%);
+  --color-spicy: #7d2727;
+  --color-spicy-wash: #f6e5e1;
+  --color-vegan: #274c2c;
+  --color-vegan-wash: #e6f0e2;
+  --color-white: #fffefa;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-numbers: "Montserrat", "Noto Sans KR", system-ui, sans-serif;
+  --container: 72rem;
+  --radius-control: 0.75rem;
+  --radius-card: 1rem;
+  --shadow-card: 0 0.5rem 1.5rem color-mix(in srgb, var(--color-ink) 8%, transparent);
+  --shadow-dialog: 0 1.5rem 4rem color-mix(in srgb, var(--color-ink) 24%, transparent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: #15130f;
+    --color-surface: #211e19;
+    --color-surface-soft: #332c20;
+    --color-ink: #f3eee4;
+    --color-muted: #b6aa98;
+    --color-accent: #e0bd5e;
+    --color-accent-ink: #3b2904;
+    --color-accent-text: #f0d47e;
+    --color-dark: #090807;
+    --color-dark-ink: #f8f2e7;
+    --color-line: #484136;
+    --color-focus: #f1ce67;
+    --color-placeholder: #2a261f;
+    --color-overlay: rgb(0 0 0 / 78%);
+    --color-spicy: #ff9a90;
+    --color-spicy-wash: #482b29;
+    --color-vegan: #a6d9a8;
+    --color-vegan-wash: #263a29;
+    --color-white: #211e19;
+  }
+}
+
