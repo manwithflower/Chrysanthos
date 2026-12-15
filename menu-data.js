@@ -1091,7 +1091,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/DIP05.webp",
     "sortOrder": 35
   },
   {
