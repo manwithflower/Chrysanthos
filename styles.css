@@ -77,8 +77,8 @@ html.js noscript { display: none; }
 .menu-tag.is-allergen { background: var(--color-surface-soft); color: var(--color-accent-text); }
 .menu-description { margin: 0.35rem 0 0; color: var(--color-muted); font-size: 0.92rem; line-height: 1.55; }
 .item-price { margin: 0.55rem 0 0; color: var(--color-accent-text); font-family: var(--font-numbers); font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 700; }
-.menu-card-image, .menu-card-placeholder, .photo-placeholder { position: relative; display: grid; width: 100%; aspect-ratio: 4 / 3; place-items: center; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-card); }
-.menu-card-image { display: block; color: var(--color-ink); object-fit: contain; background: var(--color-surface); }
+.menu-card-image, .menu-card-placeholder, .photo-placeholder { position: relative; display: grid; width: 100%; aspect-ratio: 16 / 9; place-items: center; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-card); }
+.menu-card-image { display: block; color: var(--color-ink); object-fit: cover; background: var(--color-surface); }
 .photo-placeholder { padding: 0.45rem; background: var(--color-placeholder); color: var(--color-muted); font-size: 0.78rem; text-align: center; }
 .menu-card-placeholder { padding: 0.45rem; color: var(--color-muted); font-size: 0.74rem; text-align: center; }
 .menu-card.is-placeholder .menu-description { font-family: var(--font-numbers); font-size: 0.82rem; }
@@ -103,9 +103,9 @@ html.js noscript { display: none; }
 .primary-button:hover { background: var(--color-accent-ink); }
 .primary-button:active { background: var(--color-dark); }
 .item-detail-dialog { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); margin: 0; width: calc(100% - 2rem); max-width: 42rem; max-height: calc(100svh - 2rem); padding: 0; overflow: auto; }
-.detail-figure { position: relative; display: grid; min-height: 10rem; margin: 0; place-items: center; overflow: hidden; background: var(--color-placeholder); }
-.detail-figure img { display: block; width: 100%; max-height: 48svh; object-fit: cover; }
-.detail-image-placeholder { width: min(calc(100% - 2rem), 32rem); height: 15rem; margin: 1rem; }
+.detail-figure { position: relative; display: grid; width: 100%; aspect-ratio: 16 / 9; min-height: 0; margin: 0; place-items: center; overflow: hidden; background: var(--color-placeholder); }
+.detail-figure img { display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; touch-action: pan-y; user-select: none; -webkit-user-drag: none; }
+.detail-image-placeholder { width: 100%; height: 100%; aspect-ratio: 16 / 9; margin: 0; border: 0; border-radius: 0; }
 .detail-content { padding: clamp(1.2rem, 4vw, 2rem); }
 .detail-content h2 { margin: 0; color: var(--color-ink); font-size: clamp(1.4rem, 4vw, 2rem); }
 .detail-description { margin: 0.7rem 0 1.1rem; color: var(--color-muted); }
@@ -152,7 +152,7 @@ button:disabled, a[aria-disabled="true"] { cursor: not-allowed; opacity: 0.62; }
 .language-option .flag-icon { width: 2.4rem; height: 1.7rem; }
 .language-option span { font-size: 0.78rem; }
 .menu-language-list { justify-content: center; }
-.item-detail-dialog.sheet { inset: auto 0 0; top: auto; left: 50%; transform: translate(-50%,0); width: min(100%, 48rem); max-width: 100%; max-height: min(90svh, 58rem); margin: 0; border-radius: var(--radius-card) var(--radius-card) 0 0; overscroll-behavior: contain; }
+.item-detail-dialog.sheet { inset: auto 0 0; top: auto; left: 50%; transform: translate(-50%,0); width: min(calc(100% - 1rem), 48rem); max-width: 48rem; max-height: min(90svh, 58rem); margin: 0; border-radius: var(--radius-card) var(--radius-card) 0 0; overscroll-behavior: contain; }
 .sheet[open] { animation: sheet-rise 180ms ease-out both; }
 @keyframes sheet-rise { from { transform: translate(-50%,1.5rem); opacity: 0.7; } to { transform: translate(-50%,0); opacity: 1; } }
 .detail-actions { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
@@ -241,3 +241,91 @@ html.staff-open, html.staff-open body { overflow: hidden; background: #fff; }
 .menu-subgroup-title { padding: 1.1rem 0.8rem 0.25rem; }
 .menu-subgroup-title h3 { margin: 0; color: var(--color-muted); font-size: 0.95rem; font-weight: 750; }
 .category-link[aria-current="location"] { scroll-margin-inline: 1rem; }
+
+/* v5: 16:9 photos, item navigation, editable options, and popular menu */
+.detail-media-wrap { position: relative; width: 100%; }
+.detail-step { position: absolute; z-index: 3; top: 50%; display: grid; width: 2.8rem; height: 2.8rem; place-items: center; transform: translateY(-50%); border: 1px solid color-mix(in srgb, white 75%, transparent); border-radius: 50%; background: color-mix(in srgb, var(--color-dark) 62%, transparent); color: white; font-size: 2rem; line-height: 1; cursor: pointer; }
+.detail-prev { left: 0.65rem; }
+.detail-next { right: 0.65rem; }
+.custom-options { margin: 1rem 0 0; padding: 0.8rem; border: 1px solid var(--color-line); border-radius: var(--radius-control); }
+.custom-options legend { padding-inline: 0.35rem; font-weight: 750; }
+.custom-options-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0.4rem; }
+.custom-option { display: flex; min-width: 0; min-height: 2.7rem; align-items: center; gap: 0.55rem; padding: 0.45rem 0.55rem; border-radius: 0.55rem; background: var(--color-surface-soft); font-size: 0.86rem; }
+.custom-option input { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; accent-color: var(--color-accent-text); }
+.back-to-top { position: fixed; z-index: 35; right: max(1rem,env(safe-area-inset-right)); bottom: max(1rem,env(safe-area-inset-bottom)); display: grid; width: 3rem; height: 3rem; place-items: center; border: 1px solid var(--color-line); border-radius: 50%; background: var(--color-dark); color: var(--color-dark-ink); box-shadow: var(--shadow-dialog); font-size: 1.5rem; cursor: pointer; }
+html:not(.menu-open) .back-to-top, html.staff-open .back-to-top { display: none; }
+.quick-section { padding-top: 1.6rem; }
+.quick-section h2 { margin-bottom: 0.8rem; font-size: clamp(1.35rem,3vw,1.8rem); }
+.quick-carousel { display: flex; gap: 0.85rem; overflow-x: auto; padding: 0.25rem 0 0.8rem; scrollbar-width: thin; }
+.quick-card { display: grid; width: min(21rem,84vw); min-height: 8rem; flex: 0 0 auto; grid-template-columns: minmax(0,1fr) 8rem; align-items: center; gap: 0.8rem; padding: 0.85rem; border: 1px solid var(--color-line); border-radius: var(--radius-control); background: var(--color-surface); color: var(--color-ink); cursor: pointer; text-align: left; }
+.quick-copy strong { font-size: 1.08rem; line-height: 1.3; }
+.quick-copy .item-price { margin: 0; font-size: 1rem; }
+.quick-card .menu-card-image, .quick-card .photo-placeholder { width: 8rem; aspect-ratio: 16 / 9; object-fit: cover; }
+.menu-language-option { width: auto; min-height: 2.5rem; gap: 0.4rem; padding: 0.3rem 0.55rem; }
+.menu-language-option span { color: var(--color-ink); font-size: 0.78rem; font-weight: 650; white-space: nowrap; }
+@media (max-width: 46rem) {
+  .detail-figure { border-radius: var(--radius-card) var(--radius-card) 0 0; }
+  .custom-options-list { grid-template-columns: minmax(0,1fr); }
+  .quick-card { width: min(19rem,88vw); min-height: 7rem; grid-template-columns: minmax(0,1fr) 6.5rem; }
+  .quick-card .menu-card-image, .quick-card .photo-placeholder { width: 6.5rem; }
+  .menu-language-option { gap: 0.25rem; padding-inline: 0.35rem; }
+  .menu-language-option img { width: 1.8rem; height: 1.3rem; }
+  .menu-language-option span { font-size: 0.68rem; }
+}
+/* v5.1 refinements */
+.language-option:disabled { opacity: 0.42; }
+.menu-language-list { display: grid; width: min(var(--container), calc(100% - 2.5rem)); grid-template-columns: repeat(6,minmax(0,1fr)); gap: 0.25rem; padding-block: 0.25rem; }
+.menu-language-option { width: auto; min-width: 0; min-height: 2rem; flex-direction: row; gap: 0.25rem; padding: 0.2rem 0.25rem; }
+.menu-language-option img { width: 1.65rem; height: 1.15rem; }
+.menu-language-option span { overflow: hidden; font-size: clamp(0.55rem,1.3vw,0.72rem); text-overflow: ellipsis; }
+.menu-language-option:disabled { opacity: 0.38; }
+.item-detail-dialog.sheet { width: min(calc(100vw - 1rem), 48rem); }
+.detail-media-wrap { position: relative; }
+.detail-figure { width: 100%; aspect-ratio: 16 / 9; }
+.detail-figure > img, .detail-figure > .detail-image-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+.detail-prev, .detail-next { position: fixed; top: 50%; opacity: 0.72; }
+.detail-prev:hover, .detail-next:hover { opacity: 0.95; }
+.detail-prev { left: 0.65rem; }
+.detail-next { right: 0.65rem; }
+@media (max-width: 46rem) {
+  .menu-language-list { width: calc(100% - 1rem); gap: 0.08rem; }
+  .menu-language-option { gap: 0.15rem; padding-inline: 0.12rem; }
+  .menu-language-option img { width: 1.25rem; height: 0.9rem; }
+  .menu-language-option span { font-size: clamp(0.48rem,2.1vw,0.62rem); }
+}
+
+/* 탐색 버튼은 스크롤 컨테이너가 아닌 팝업 뷰포트를 기준으로 사진 중앙에 둡니다. */
+#item-detail-dialog.sheet { position: fixed; }
+#item-detail-dialog.sheet .detail-media-wrap { position: relative; height: auto; overflow: visible; }
+#item-detail-dialog.sheet .detail-figure { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0; overflow: hidden; }
+#item-detail-dialog.sheet .detail-figure > img,
+#item-detail-dialog.sheet .detail-figure > .detail-image-placeholder { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+#item-detail-dialog.sheet .detail-prev,
+#item-detail-dialog.sheet .detail-next { position: fixed; top: 50%; transform: translateY(-50%); opacity: 0.72; }
+#item-detail-dialog.sheet .detail-prev { left: max(0.65rem, calc((100vw - 48rem) / 2 + 0.65rem)); }
+#item-detail-dialog.sheet .detail-next { right: max(0.65rem, calc((100vw - 48rem) / 2 + 0.65rem)); }
+/* 상세 팝업은 독립 스크롤 영역을 사용하고 이동 버튼은 다이얼로그에 고정 */
+#item-detail-dialog.sheet { position: fixed; display: flex; flex-direction: column; overflow: hidden; }
+#item-detail-dialog.sheet[open] { display: flex; }
+#item-detail-dialog.sheet .detail-dialog-scroll { position: relative; flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
+#item-detail-dialog.sheet .detail-figure { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0; overflow: hidden; }
+#item-detail-dialog.sheet .detail-figure > img,
+#item-detail-dialog.sheet .detail-figure > .detail-image-placeholder { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+#item-detail-dialog.sheet .detail-prev,
+#item-detail-dialog.sheet .detail-next { position: absolute; top: 50%; z-index: 8; transform: translateY(-50%); opacity: 0.68; }
+#item-detail-dialog.sheet .detail-prev { left: 0.65rem; }
+#item-detail-dialog.sheet .detail-next { right: 0.65rem; }
+/* 상세 다이얼로그는 기본적으로 닫힌 상태를 유지합니다. 콘텐츠만 스크롤되고 좌우 버튼은 다이얼로그 중앙에 고정됩니다. */
+#item-detail-dialog.sheet { position: fixed; display: block; overflow: hidden; }
+#item-detail-dialog.sheet:not([open]) { display: none; }
+#item-detail-dialog.sheet[open] { display: block; }
+#item-detail-dialog.sheet .detail-dialog-scroll { display: block; width: 100%; max-height: min(90svh, 58rem); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
+#item-detail-dialog.sheet .detail-figure { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0; overflow: hidden; }
+#item-detail-dialog.sheet .detail-figure > img,
+#item-detail-dialog.sheet .detail-figure > .detail-image-placeholder { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+#item-detail-dialog.sheet .detail-step { position: fixed; top: 50%; z-index: 20; transform: translateY(-50%); opacity: 0.68; }
+#item-detail-dialog.sheet .detail-prev { left: max(0.65rem, calc((100vw - 48rem) / 2 + 0.65rem)); }
+#item-detail-dialog.sheet .detail-next { right: max(0.65rem, calc((100vw - 48rem) / 2 + 0.65rem)); }
+/* 탐색 방향 고정: 이전은 왼쪽, 다음은 오른쪽 */
+#item-detail-dialog #detail-prev { left: 0.65rem !important; right: auto !important; }
+#item-detail-dialog #detail-next { right: 0.65rem !important; left: auto !important; }

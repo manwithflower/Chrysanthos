@@ -4,6 +4,10 @@ const subgroups = Array.isArray(window.MENU_SUBGROUPS) ? window.MENU_SUBGROUPS :
 const dips = Array.isArray(window.DIP) ? window.DIP : [];
 const storeInfo = window.STORE_INFO || {};
 const SAUCE_CATS = ['BWL', 'GLZ', 'KFC', 'SKW', 'SID'];
+// 인기 메뉴는 menuCode 기준으로 이 목록만 수정하면 관리할 수 있습니다.
+const FEATURED_MENU_CODES = ['BWL01', 'BWL02', 'GLZ01', 'HDG03', 'KOR02'];
+// 메뉴별 선택 옵션을 편집할 때 menuCode에 옵션 이름 배열을 추가합니다.
+const MENU_OPTIONS = Object.fromEntries(items.filter((item) => !item.isPlaceholder).map((item) => [item.menuCode, Array.from({ length: 10 }, (_, index) => `옵션 ${index + 1}`)]));
 let language = 'ko';
 let cart = [];
 let cur = null;
@@ -20,7 +24,7 @@ const copy = {
   ko: {
     skip: '메뉴로 바로 가기', choose: '언어를 선택하세요', menuTitle: '메뉴', metaDescription: 'CHRYSANTHOS 한국 메뉴를 둘러보세요.', heroAlt: 'CHRYSANTHOS 메뉴 대표 이미지', noteLang: '한국어와 영어를 제공합니다. 다른 언어는 번역 준비 중입니다.',
     store: '매장 안내', draft: '시안용', hours: '운영 시간', location: '위치',
-    nav: '메뉴 탐색', quick: '빠른 메뉴', menuNote: '알레르기와 식이 정보는 확인된 내용만 표시합니다. 일부 정보는 확인 중입니다.',
+    nav: '메뉴 탐색', quick: '인기 메뉴', menuNote: '알레르기와 식이 정보는 확인된 내용만 표시합니다. 일부 정보는 확인 중입니다.', optionsTitle: '메뉴 옵션',
     promotionClose: '닫기', promotionReady: '프로모션 안내 준비 중', promotionDesc: '새로운 소식을 준비하고 있습니다.', browse: '메뉴 둘러보기',
     closeDetail: '메뉴 상세 닫기', photoPending: '사진 준비 중', allergen: '알레르기 정보', allergenReview: '알레르기 확인', allergenMissing: '엑셀에 알레르기 정보 미기재', allergenDirect: '엑셀 메뉴 행에 입력된 정보입니다.', allergenPartial: '일부 재료 연결 정보가 비어 있어 전체 확인이 필요합니다.', allergenDerived: '재료 및 레시피 시트의 기록을 합산했습니다.', diet: '식이 정보', spicy: '매운맛', pending: '확인 중',
     sauceTitle: '딥핑 소스 추가', quantityLess: '수량 줄이기', quantityMore: '수량 늘리기', add: '장바구니에 담기',
@@ -35,7 +39,7 @@ const copy = {
   en: {
     skip: 'Skip to menu', choose: 'Choose your language', menuTitle: 'Menu', metaDescription: 'Explore the CHRYSANTHOS menu.', heroAlt: 'CHRYSANTHOS menu', noteLang: 'Korean and English are available. Other languages are being prepared.',
     store: 'Store information', draft: 'Preview', hours: 'Opening hours', location: 'Location',
-    nav: 'Explore the menu', quick: 'Quick picks', menuNote: 'Only confirmed allergen and dietary details are shown. Some information is still being checked.',
+    nav: 'Explore the menu', quick: 'Popular menu', menuNote: 'Only confirmed allergen and dietary details are shown. Some information is still being checked.', optionsTitle: 'Menu options',
     promotionClose: 'Close', promotionReady: 'Promotions coming soon', promotionDesc: 'New updates are being prepared.', browse: 'Browse the menu',
     closeDetail: 'Close menu details', photoPending: 'Photo coming soon', allergen: 'Allergen information', allergenReview: 'Allergen review', allergenMissing: 'No allergens are listed in the workbook', allergenDirect: 'Entered in the workbook menu row.', allergenPartial: 'Some recipe or ingredient links are missing; confirm the complete list.', allergenDerived: 'Combined from the workbook ingredient and recipe records.', diet: 'Dietary information', spicy: 'Spice level', pending: 'To be confirmed',
     sauceTitle: 'Add dipping sauces', quantityLess: 'Decrease quantity', quantityMore: 'Increase quantity', add: 'Add to basket',
@@ -98,16 +102,18 @@ function renderStaticCopy() {
   setText('promotion-close', t('promotionClose')); $('#promotion-close').setAttribute('aria-label', t('promotionClose'));
   setText('promotion-art-label', t('promotionArt')); setText('promotion-title', t('promotionReady')); setText('promotion-description', t('promotionDesc')); setText('browse-menu', t('browse'));
   setText('detail-close', t('promotionClose')); $('#detail-close').setAttribute('aria-label', t('closeDetail'));
-  setText('detail-image-placeholder', t('photoPending')); setText('sauce-title', t('sauceTitle'));
+  setText('detail-image-placeholder', t('photoPending'));
+  setText('custom-options-title', t('optionsTitle'));
+  $('#detail-prev').setAttribute('aria-label', language === 'ko' ? '이전 메뉴' : 'Previous menu');
+  $('#detail-next').setAttribute('aria-label', language === 'ko' ? '다음 메뉴' : 'Next menu');
+  $('#back-to-top').setAttribute('aria-label', language === 'ko' ? '맨 위로 이동' : 'Back to top');
   $('#qty-minus').setAttribute('aria-label', t('quantityLess')); $('#qty-plus').setAttribute('aria-label', t('quantityMore')); setText('add-to-cart', t('add'));
   setText('bar-label', t('cart')); setText('cart-close', t('promotionClose')); $('#cart-close').setAttribute('aria-label', t('promotionClose'));
   setText('cart-title', t('cart')); setText('cart-total-label', t('total')); setText('offline-note', t('offline')); setText('show-staff', t('showStaff'));
   setText('staff-back-label', t('back')); $('#staff-close').setAttribute('aria-label', t('back')); setText('staff-tag', t('staffTag'));
   setText('staff-eyebrow', t('staffEyebrow')); setText('staff-title', t('order')); setText('staff-total-label', t('total')); setText('staff-disclaimer', t('staffDisclaimer'));
   document.querySelectorAll('[data-language]').forEach((button) => {
-    const labels = language === 'ko'
-      ? { el:'Ελληνικά · 준비 중',en:'English',de:'Deutsch · 준비 중',fr:'Français · 준비 중',it:'Italiano · 준비 중',ko:'한국어' }
-      : { el:'Ελληνικά · Coming soon',en:'English',de:'Deutsch · Coming soon',fr:'Français · Coming soon',it:'Italiano · Coming soon',ko:'한국어 · 준비 중' };
+    const labels = { el:'Ελληνικά',en:'English',de:'Deutsch',fr:'Français',it:'Italiano',ko:'한국어' };
     const label=labels[button.dataset.language];
     button.setAttribute('aria-label',label);
     if(button.classList.contains('language-option')) { const span=button.querySelector('span'); if(span)span.textContent=label; }
@@ -223,7 +229,7 @@ function renderMenu() {
     link.append(makeCategoryPhoto(group[0])); const label = document.createElement('span'); label.className = 'category-label'; label.textContent = categoryName(category); link.append(label); categoryList.append(link);
     link.addEventListener('click',(event)=>{event.preventDefault();navigateToCategory(section.id);});
   });
-  items.filter((item) => item.categoryCode !== 'DIP' && !item.isPlaceholder).slice(0, 6).forEach((item) => carousel.append(makeCard(item, true)));
+  FEATURED_MENU_CODES.map((code) => items.find((item) => item.menuCode === code)).filter(Boolean).forEach((item) => carousel.append(makeCard(item, true)));
   scheduleActiveCategoryUpdate();
 }
 function setActiveCategory(sectionId) {
@@ -284,24 +290,41 @@ function detail(item, card) {
   const image = $('#detail-image');
   if (item.image) { image.src = item.image; image.alt = `${itemName(item)} ${language === 'ko' ? '사진' : 'photo'}`; image.hidden = false; $('#detail-image-placeholder').hidden = true; image.onerror = () => { image.hidden = true; $('#detail-image-placeholder').hidden = false; }; }
   else { image.removeAttribute('src'); image.alt = ''; image.hidden = true; $('#detail-image-placeholder').hidden = false; }
-  renderSauceOptions(); updateDetailPrice(); $('#qty-value').textContent = String(qty);
+  renderCustomOptions(); updateDetailPrice(); $('#qty-value').textContent = String(qty);
   if (!detailDialog.open) detailDialog.showModal();
   $('#detail-close').focus({ preventScroll: true });
   if (Math.abs(window.scrollY-lastPageScrollY)>1) restoreScrollY(lastPageScrollY);
 }
-function renderSauceOptions() {
-  const fieldset = $('#sauce-options'), list = $('#sauce-list'); list.replaceChildren();
-  const show = Boolean(cur && SAUCE_CATS.includes(cur.categoryCode) && dips.length);
-  fieldset.hidden = !show;
-  if (!show) return;
-  dips.forEach((dip) => {
-    const label = document.createElement('label'); label.className = 'sauce-option';
-    const input = document.createElement('input'); input.type = 'checkbox'; input.value = dip.menuCode; input.checked = sel.has(dip.menuCode);
-    input.addEventListener('change', () => { if (input.checked) sel.add(dip.menuCode); else sel.delete(dip.menuCode); updateDetailPrice(); });
-    const name = document.createElement('span'); name.textContent = itemName(dip);
-    const price = document.createElement('strong'); price.textContent = `+${money(dip.price)}`;
-    label.append(input,name,price); list.append(label);
+function renderCustomOptions() {
+  const fieldset = $('#custom-options'), list = $('#custom-options-list');
+  const options = MENU_OPTIONS[cur?.menuCode] || [];
+  list.replaceChildren(); fieldset.hidden = options.length === 0;
+  options.forEach((name, index) => {
+    const label = document.createElement('label'); label.className = 'custom-option';
+    const input = document.createElement('input'); input.type = 'checkbox'; input.name = `menu-option-${cur.menuCode}`; input.value = name;
+    const text = document.createElement('span'); text.textContent = name;
+    label.append(input, text); list.append(label);
   });
+}
+function showAdjacentItem(item) {
+  if (!item) return;
+  const savedScrollY = lastPageScrollY, sourceCard = lastMenuCard;
+  cur = item; qty = 1; sel = new Set();
+  $('#detail-name').textContent = itemName(item); $('#detail-description').textContent = itemDescription(item);
+  $('#detail-facts').replaceChildren();
+  const allergens = (item.allergens || []).map((code) => t('allergyNames')[code] || code);
+  showFact(t('allergen'), allergens.length ? allergens.join(', ') : t('allergenMissing'));
+  const allergenReview = item.allergenStatus === 'partial' ? t('allergenPartial') : (item.allergenStatus === 'derived' ? t('allergenDerived') : (item.allergenStatus === 'explicit' ? t('allergenDirect') : t('allergenMissing')));
+  showFact(t('allergenReview'), allergenReview);
+  const diets = (item.dietaryTags || []).map((tag) => t('tagNames')[tag] || '').filter(Boolean);
+  showFact(t('diet'), diets.length ? diets.join(', ') : t('pending'));
+  showFact(t('spicy'), (item.dietaryTags || []).includes('spicy') ? t('tagNames').spicy : t('pending'));
+  const image = $('#detail-image');
+  if (item.image) { image.src = item.image; image.alt = `${itemName(item)} ${language === 'ko' ? '사진' : 'photo'}`; image.hidden = false; $('#detail-image-placeholder').hidden = true; }
+  else { image.removeAttribute('src'); image.alt = ''; image.hidden = true; $('#detail-image-placeholder').hidden = false; }
+  lastPageScrollY = savedScrollY; lastMenuCard = sourceCard;
+  renderCustomOptions(); updateDetailPrice(); $('#qty-value').textContent = '1';
+  detailDialog.scrollTop = 0;
 }
 function updateDetailPrice() {
   const extra = [...sel].reduce((sum,code) => sum + priceOf(dips.find((dip) => dip.menuCode === code)),0);
@@ -364,7 +387,7 @@ function beginMenu(lang) {
 document.querySelectorAll('[data-language]:not(:disabled)').forEach((button)=>button.addEventListener('click',()=>{
   const chosen=button.dataset.language; const firstSelection=!welcome.hidden;
   language=chosen; renderStaticCopy(); renderMenu(); renderCart();
-  if (detailDialog.open && cur) { const selectedCur=cur, selectedCard=$(`.menu-card[data-menu-id="${cur.id}"]`) || lastMenuCard, selectedQty=qty, selectedSauces=new Set(sel); detail(selectedCur,selectedCard); qty=selectedQty; sel=selectedSauces; $('#qty-value').textContent=String(qty); renderSauceOptions(); updateDetailPrice(); }
+  if (detailDialog.open && cur) { const selectedCur=cur, selectedCard=$(`.menu-card[data-menu-id="${cur.id}"]`) || lastMenuCard, selectedQty=qty, selectedSauces=new Set(sel); detail(selectedCur,selectedCard); qty=selectedQty; sel=selectedSauces; $('#qty-value').textContent=String(qty); renderCustomOptions(); updateDetailPrice(); }
   if (staffScreen && !staffScreen.hidden) openStaff();
   if (firstSelection) { welcome.hidden=true; menuPage.hidden=false; document.documentElement.classList.add('menu-open'); promotionDialog.showModal(); }
 }));
@@ -382,6 +405,28 @@ $('#add-to-cart').addEventListener('click',addToCart);
 $('#bar').addEventListener('click',()=>{renderCart();cartDialog.showModal();}); $('#cart-close').addEventListener('click',()=>cartDialog.close());
 cartDialog.addEventListener('click',(event)=>{if(event.target===cartDialog)cartDialog.close();}); $('#show-staff').addEventListener('click',openStaff); $('#staff-close').addEventListener('click',closeStaff);
 document.addEventListener('keydown',(event)=>{if(event.key==='Escape'&&!staffScreen.hidden)closeStaff();});
+
+const swipeSurface = $('.detail-figure');
+let swipeStartX = 0, swipeStartY = 0;
+swipeSurface.addEventListener('pointerdown', (event) => { swipeStartX = event.clientX; swipeStartY = event.clientY; }, { passive: true });
+swipeSurface.addEventListener('pointerup', (event) => {
+  const deltaX = event.clientX - swipeStartX, deltaY = event.clientY - swipeStartY;
+  if (Math.abs(deltaX) < 55 || Math.abs(deltaX) < Math.abs(deltaY) * 1.25 || !cur) return;
+  const available = items.filter((item) => !item.isPlaceholder && item.categoryCode !== 'DIP');
+  const index = available.findIndex((item) => item.menuCode === cur.menuCode);
+  const next = available[index + (deltaX < 0 ? 1 : -1)];
+  showAdjacentItem(next);
+}, { passive: true });
+$('#detail-prev').addEventListener('click', () => moveDetail(-1));
+$('#detail-next').addEventListener('click', () => moveDetail(1));
+function moveDetail(direction) {
+  if (!cur) return;
+  const available = items.filter((item) => !item.isPlaceholder && item.categoryCode !== 'DIP');
+  const index = available.findIndex((item) => item.menuCode === cur.menuCode);
+  const next = available[index + direction];
+  showAdjacentItem(next);
+}
+$('#back-to-top').addEventListener('click', () => scrollToPageY(0));
 
 renderStaticCopy(); renderMenu(); renderCart();
 window.addEventListener('scroll',handlePageScroll,{passive:true});
