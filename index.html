@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ko">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,6 +15,7 @@
   <script defer src="site-info.js"></script>
   <script defer src="app.js"></script>
 </head>
+
 <body>
   <a class="skip-link" href="#menu-list" id="skip-link">메뉴로 바로 가기</a>
   <section id="welcome-screen" class="welcome-screen" aria-labelledby="welcome-title">
@@ -22,12 +24,18 @@
       <img class="welcome-logo" src="assets/brand-logo.png" alt="CHRYSANTHOS Korean Casual Eats" />
       <h1 id="welcome-title">언어를 선택하세요</h1>
       <div class="language-options" role="group" aria-label="메뉴 언어">
-        <button class="language-option" type="button" disabled data-language="el" lang="el" aria-label="Ελληνικά"><img class="flag-icon" src="assets/flags/flag_el.svg" alt="" /><span>Ελληνικά</span></button>
-        <button class="language-option" type="button" disabled data-language="en" lang="en" aria-label="English"><img class="flag-icon" src="assets/flags/flag_en.svg" alt="" /><span>English</span></button>
-        <button class="language-option" type="button" disabled data-language="de" lang="de" aria-label="Deutsch"><img class="flag-icon" src="assets/flags/flag_de.svg" alt="" /><span>Deutsch</span></button>
-        <button class="language-option" type="button" disabled data-language="fr" lang="fr" aria-label="Français"><img class="flag-icon" src="assets/flags/flag_fr.svg" alt="" /><span>Français</span></button>
-        <button class="language-option" type="button" disabled data-language="it" lang="it" aria-label="Italiano"><img class="flag-icon" src="assets/flags/flag_it.svg" alt="" /><span>Italiano</span></button>
-        <button class="language-option" type="button" data-language="ko" lang="ko" aria-label="한국어"><img class="flag-icon" src="assets/flags/flag_ko.svg" alt="" /><span>한국어</span></button>
+        <button class="language-option" type="button" disabled data-language="el" lang="el" aria-label="Ελληνικά"><img
+            class="flag-icon" src="assets/flags/flag_el.svg" alt="" /><span>Ελληνικά</span></button>
+        <button class="language-option is-ready" type="button" data-language="en" lang="en" aria-label="English"><img
+            class="flag-icon" src="assets/flags/flag_en.svg" alt="" /><span>English</span></button>
+        <button class="language-option" type="button" disabled data-language="de" lang="de" aria-label="Deutsch"><img
+            class="flag-icon" src="assets/flags/flag_de.svg" alt="" /><span>Deutsch</span></button>
+        <button class="language-option" type="button" disabled data-language="fr" lang="fr" aria-label="Français"><img
+            class="flag-icon" src="assets/flags/flag_fr.svg" alt="" /><span>Français</span></button>
+        <button class="language-option" type="button" disabled data-language="it" lang="it" aria-label="Italiano"><img
+            class="flag-icon" src="assets/flags/flag_it.svg" alt="" /><span>Italiano</span></button>
+        <button class="language-option is-ready" type="button" data-language="ko" lang="ko" aria-label="한국어"><img
+            class="flag-icon" src="assets/flags/flag_ko.svg" alt="" /><span>한국어</span></button>
       </div>
       <p class="language-note" id="language-note">한국어와 영어 메뉴를 선택할 수 있습니다.</p>
     </div>
@@ -44,14 +52,27 @@
         <div class="menu-hero-overlay" aria-hidden="true"></div>
       </section>
       <nav class="category-nav" aria-label="메뉴 탐색">
-        <div class="menu-language-bar"><div class="menu-language-list container" role="group" aria-label="메뉴 언어 선택">
-          <button class="menu-language-option language-option" type="button" disabled data-language="el" lang="el" aria-label="Ελληνικά"><img class="flag-icon" src="assets/flags/flag_el.svg" alt="" /><span>Ελληνικά</span></button>
-          <button class="menu-language-option language-option" type="button" disabled data-language="en" lang="en" aria-label="English"><img class="flag-icon" src="assets/flags/flag_en.svg" alt="" /><span>English</span></button>
-          <button class="menu-language-option language-option" type="button" disabled data-language="de" lang="de" aria-label="Deutsch"><img class="flag-icon" src="assets/flags/flag_de.svg" alt="" /><span>Deutsch</span></button>
-          <button class="menu-language-option language-option" type="button" disabled data-language="fr" lang="fr" aria-label="Français"><img class="flag-icon" src="assets/flags/flag_fr.svg" alt="" /><span>Français</span></button>
-          <button class="menu-language-option language-option" type="button" disabled data-language="it" lang="it" aria-label="Italiano"><img class="flag-icon" src="assets/flags/flag_it.svg" alt="" /><span>Italiano</span></button>
-          <button class="menu-language-option language-option" type="button" data-language="ko" lang="ko" aria-label="한국어"><img class="flag-icon" src="assets/flags/flag_ko.svg" alt="" /><span>한국어</span></button>
-        </div></div>
+        <div class="menu-language-bar">
+          <div class="menu-language-list container" role="group" aria-label="메뉴 언어 선택">
+            <button class="menu-language-option language-option" type="button" disabled data-language="el" lang="el"
+              aria-label="Ελληνικά"><img class="flag-icon" src="assets/flags/flag_el.svg"
+                alt="" /><span>Ελληνικά</span></button>
+            <button class="menu-language-option language-option" type="button" data-language="en" lang="en"
+              aria-label="English"><img class="flag-icon" src="assets/flags/flag_en.svg"
+                alt="" /><span>English</span></button>
+            <button class="menu-language-option language-option" type="button" disabled data-language="de" lang="de"
+              aria-label="Deutsch"><img class="flag-icon" src="assets/flags/flag_de.svg"
+                alt="" /><span>Deutsch</span></button>
+            <button class="menu-language-option language-option" type="button" disabled data-language="fr" lang="fr"
+              aria-label="Français"><img class="flag-icon" src="assets/flags/flag_fr.svg"
+                alt="" /><span>Français</span></button>
+            <button class="menu-language-option language-option" type="button" disabled data-language="it" lang="it"
+              aria-label="Italiano"><img class="flag-icon" src="assets/flags/flag_it.svg"
+                alt="" /><span>Italiano</span></button>
+            <button class="menu-language-option language-option" type="button" data-language="ko" lang="ko"
+              aria-label="한국어"><img class="flag-icon" src="assets/flags/flag_ko.svg" alt="" /><span>한국어</span></button>
+          </div>
+        </div>
         <div id="category-list" class="category-list container"></div>
       </nav>
       <section id="quick-section" class="quick-section container" aria-labelledby="quick-title">
@@ -59,12 +80,17 @@
         <div id="car" class="quick-carousel" aria-label="인기 메뉴"></div>
       </section>
       <div id="menu-list" class="menu-list container" aria-live="polite"></div>
-      <aside class="menu-note container" aria-label="메뉴 정보 안내"><p id="menu-note-text">알레르기와 식이 정보는 확인된 내용만 표시합니다. 일부 정보는 확인 중입니다.</p></aside>
+      <aside class="menu-note container" aria-label="메뉴 정보 안내">
+        <p id="menu-note-text">알레르기와 식이 정보는 확인된 내용만 표시합니다. 일부 정보는 확인 중입니다.</p>
+      </aside>
     </main>
     <footer class="store-footer">
       <div class="container footer-inner">
         <img class="footer-logo" src="assets/brand-logo.png" alt="" aria-hidden="true" />
-        <section aria-labelledby="footer-store-heading"><h2 id="footer-store-heading">매장 안내 <span class="draft-inline">(시안용)</span></h2><dl id="footer-store-info" class="store-info-list"></dl></section>
+        <section aria-labelledby="footer-store-heading">
+          <h2 id="footer-store-heading">매장 안내 <span class="draft-inline">(시안용)</span></h2>
+          <dl id="footer-store-info" class="store-info-list"></dl>
+        </section>
       </div>
     </footer>
   </div>
@@ -72,18 +98,33 @@
   <dialog id="promotion-dialog" class="promotion-dialog" aria-labelledby="promotion-title">
     <button id="promotion-close" class="dialog-close" type="button" aria-label="닫기">닫기</button>
     <div class="promotion-art" aria-hidden="true"><span id="promotion-art-label">프로모션 안내 준비 중</span></div>
-    <div class="promotion-copy"><h2 id="promotion-title">프로모션 안내 준비 중</h2><p id="promotion-description">새로운 소식을 준비하고 있습니다.</p><button id="browse-menu" class="primary-button" type="button">메뉴 둘러보기</button></div>
+    <div class="promotion-copy">
+      <h2 id="promotion-title">프로모션 안내 준비 중</h2>
+      <p id="promotion-description">새로운 소식을 준비하고 있습니다.</p><button id="browse-menu" class="primary-button"
+        type="button">메뉴 둘러보기</button>
+    </div>
   </dialog>
 
   <dialog id="item-detail-dialog" class="item-detail-dialog sheet" aria-labelledby="detail-name">
     <button id="detail-close" class="dialog-close" type="button" aria-label="상세 닫기">닫기</button>
     <div class="detail-dialog-scroll">
-      <figure class="detail-figure"><img id="detail-image" alt="" /><div id="detail-image-placeholder" class="photo-placeholder detail-image-placeholder" hidden>사진 준비 중</div></figure>
+      <figure class="detail-figure"><img id="detail-image" alt="" />
+        <div id="detail-image-placeholder" class="photo-placeholder detail-image-placeholder" hidden>사진 준비 중</div>
+      </figure>
       <section class="detail-content" aria-label="메뉴 상세">
-        <h2 id="detail-name"></h2><p id="detail-description" class="detail-description"></p>
+        <h2 id="detail-name"></h2>
+        <p id="detail-description" class="detail-description"></p>
         <dl id="detail-facts" class="detail-facts"></dl>
-        <fieldset id="custom-options" class="custom-options"><legend id="custom-options-title">메뉴 옵션</legend><div id="custom-options-list" class="custom-options-list"></div></fieldset>
-        <div class="detail-actions"><div class="quantity-control"><button id="qty-minus" type="button" aria-label="수량 줄이기">−</button><output id="qty-value" aria-live="polite">1</output><button id="qty-plus" type="button" aria-label="수량 늘리기">+</button></div><p id="detail-price" class="detail-price"></p></div>
+        <fieldset id="custom-options" class="custom-options">
+          <legend id="custom-options-title">메뉴 옵션</legend>
+          <div id="custom-options-list" class="custom-options-list"></div>
+        </fieldset>
+        <div class="detail-actions">
+          <div class="quantity-control"><button id="qty-minus" type="button" aria-label="수량 줄이기">−</button><output
+              id="qty-value" aria-live="polite">1</output><button id="qty-plus" type="button"
+              aria-label="수량 늘리기">+</button></div>
+          <p id="detail-price" class="detail-price"></p>
+        </div>
         <button id="add-to-cart" class="primary-button add-to-cart" type="button">장바구니에 담기</button>
       </section>
     </div>
@@ -93,19 +134,35 @@
 
   <button id="back-to-top" class="back-to-top" type="button" aria-label="맨 위로 이동" title="맨 위로 이동">↑</button>
 
-  <button id="bar" class="cart-bar" type="button" hidden aria-haspopup="dialog"><span id="bar-label">장바구니</span><span id="bar-count">0</span><strong id="bar-total">€0.00</strong></button>
+  <button id="bar" class="cart-bar" type="button" hidden aria-haspopup="dialog"><span id="bar-label">장바구니</span><span
+      id="bar-count">0</span><strong id="bar-total">€0.00</strong></button>
   <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
     <button id="cart-close" class="dialog-close" type="button" aria-label="장바구니 닫기">닫기</button>
-    <section class="cart-content"><h2 id="cart-title">장바구니</h2><ul id="cart-items" class="cart-items"></ul><p class="cart-total-row"><span id="cart-total-label">총액</span><strong id="cart-total">€0.00</strong></p><p id="offline-note" class="offline-note">결제 또는 서버 전송 없이 직원에게 보여주는 용도입니다.</p><button id="show-staff" class="primary-button staff-button" type="button">직원에게 보여주기</button></section>
+    <section class="cart-content">
+      <h2 id="cart-title">장바구니</h2>
+      <ul id="cart-items" class="cart-items"></ul>
+      <p class="cart-total-row"><span id="cart-total-label">총액</span><strong id="cart-total">€0.00</strong></p>
+      <p id="offline-note" class="offline-note">결제 또는 서버 전송 없이 직원에게 보여주는 용도입니다.</p><button id="show-staff"
+        class="primary-button staff-button" type="button">직원에게 보여주기</button>
+    </section>
   </dialog>
 
   <section id="staff" class="staff-screen" hidden aria-labelledby="staff-title" aria-modal="true" role="dialog">
-    <header class="staff-header"><button id="staff-close" type="button" aria-label="메뉴로 돌아가기">← <span id="staff-back-label">메뉴로 돌아가기</span></button><span id="staff-tag">직원 확인용</span></header>
-    <main class="staff-main"><p class="staff-eyebrow" id="staff-eyebrow">직원에게 보여주세요</p><h1 id="staff-title">주문 내역</h1><p id="staff-time" class="staff-time"></p><ul id="staff-items" class="staff-items"></ul><div class="staff-total"><span id="staff-total-label">총액</span><strong id="staff-total">€0.00</strong></div><p id="staff-disclaimer" class="staff-disclaimer">이 화면은 주문 내용을 보여주기 위한 것입니다. 결제되거나 전송되지 않습니다.</p></main>
+    <header class="staff-header"><button id="staff-close" type="button" aria-label="메뉴로 돌아가기">← <span
+          id="staff-back-label">메뉴로 돌아가기</span></button><span id="staff-tag">직원 확인용</span></header>
+    <main class="staff-main">
+      <p class="staff-eyebrow" id="staff-eyebrow">직원에게 보여주세요</p>
+      <h1 id="staff-title">주문 내역</h1>
+      <p id="staff-time" class="staff-time"></p>
+      <ul id="staff-items" class="staff-items"></ul>
+      <div class="staff-total"><span id="staff-total-label">총액</span><strong id="staff-total">€0.00</strong></div>
+      <p id="staff-disclaimer" class="staff-disclaimer">이 화면은 주문 내용을 보여주기 위한 것입니다. 결제되거나 전송되지 않습니다.</p>
+    </main>
   </section>
 
   <script>
     document.documentElement.classList.add('js');
   </script>
 </body>
+
 </html>

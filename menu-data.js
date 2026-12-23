@@ -56,7 +56,7 @@ window.MENU_CATEGORIES = [
     "sortOrder": 7
   },
   {
-    "code": "SID",
+    "code": "FRY",
     "names": {
       "ko": "기타 메뉴",
       "en": "Sides"
@@ -685,8 +685,10 @@ window.MENU_ITEMS = [
     "allergens": [
       "EGG",
       "GLU",
+      "MIL",
       "MUS",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -712,7 +714,8 @@ window.MENU_ITEMS = [
       "GLU",
       "MIL",
       "MUS",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -738,7 +741,8 @@ window.MENU_ITEMS = [
       "GLU",
       "MIL",
       "MUS",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -782,7 +786,7 @@ window.MENU_ITEMS = [
     },
     "descriptions": {
       "ko": "한국인들이 가장 사랑하는 달콤 짭조름한 쌀떡 요리",
-      "en": ""
+      "en": "Chewy rice cakes, fish cakes, and a boiled egg simmered in a rich, savory, and moderately spicy gochujang sauce, topped with fresh green onions"
     },
     "price": 8.0,
     "allergens": [
@@ -815,7 +819,8 @@ window.MENU_ITEMS = [
       "EGG",
       "GLU",
       "MUS",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -839,7 +844,8 @@ window.MENU_ITEMS = [
     "allergens": [
       "GLU",
       "SES",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -893,7 +899,8 @@ window.MENU_ITEMS = [
       "MIL",
       "MUS",
       "PEA",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -901,9 +908,9 @@ window.MENU_ITEMS = [
     "sortOrder": 27
   },
   {
-    "id": "SID01",
-    "menuCode": "SID01",
-    "categoryCode": "SID",
+    "id": "FRY01",
+    "menuCode": "FRY01",
+    "categoryCode": "FRY",
     "subgroupCode": null,
     "names": {
       "ko": "클래식 감자튀김",
@@ -917,13 +924,13 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": "assets/menu/items/SID01.webp",
+    "image": "assets/menu/items/FRY01.webp",
     "sortOrder": 28
   },
   {
-    "id": "SID02",
-    "menuCode": "SID02",
-    "categoryCode": "SID",
+    "id": "FRY02",
+    "menuCode": "FRY02",
+    "categoryCode": "FRY",
     "subgroupCode": null,
     "names": {
       "ko": "케이준 감자튀김",
@@ -933,7 +940,7 @@ window.MENU_ITEMS = [
       "ko": "허니 버터 또는 치즈 파우더 쉐이킹 감자튀김",
       "en": "Golden fries tossed in a zesty, flavorful Cajun spice blend—packed with a bold, savory kick"
     },
-    "price": 3.5,
+    "price": 4.0,
     "allergens": [
       "CEL",
       "GLU",
@@ -941,13 +948,13 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/SID02.webp",
+    "image": "assets/menu/items/FRY02.webp",
     "sortOrder": 29
   },
   {
-    "id": "SID03",
-    "menuCode": "SID03",
-    "categoryCode": "SID",
+    "id": "FRY03",
+    "menuCode": "FRY03",
+    "categoryCode": "FRY",
     "subgroupCode": null,
     "names": {
       "ko": "팔라펠 튀김",
@@ -961,16 +968,42 @@ window.MENU_ITEMS = [
     "allergens": [
       "GLU",
       "SES",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/SID03.webp",
+    "image": "assets/menu/items/FRY03.webp",
     "sortOrder": 30
   },
   {
     "id": "DIP01",
     "menuCode": "DIP01",
+    "categoryCode": "DIP",
+    "subgroupCode": null,
+    "names": {
+      "ko": "스위트 칠리 소스",
+      "en": "Sweet Chili Dip"
+    },
+    "descriptions": {
+      "ko": "소형 딥 용기",
+      "en": "A classic, mild chili dip featuring a pleasant balance of fruity sweetness and a subtle kick of spice"
+    },
+    "price": 0.9,
+    "allergens": [
+      "GLU",
+      "MOL",
+      "SOY",
+      "SUL"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": "assets/menu/items/DIP01.webp",
+    "sortOrder": 31
+  },
+  {
+    "id": "DIP02",
+    "menuCode": "DIP02",
     "categoryCode": "DIP",
     "subgroupCode": null,
     "names": {
@@ -990,12 +1023,12 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/DIP01.webp",
-    "sortOrder": 31
+    "image": "assets/menu/items/DIP02.webp",
+    "sortOrder": 32
   },
   {
-    "id": "DIP02",
-    "menuCode": "DIP02",
+    "id": "DIP03",
+    "menuCode": "DIP03",
     "categoryCode": "DIP",
     "subgroupCode": null,
     "names": {
@@ -1015,12 +1048,12 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/DIP02.webp",
-    "sortOrder": 32
+    "image": "assets/menu/items/DIP03.webp",
+    "sortOrder": 33
   },
   {
-    "id": "DIP03",
-    "menuCode": "DIP03",
+    "id": "DIP04",
+    "menuCode": "DIP04",
     "categoryCode": "DIP",
     "subgroupCode": null,
     "names": {
@@ -1039,12 +1072,12 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/DIP03.webp",
-    "sortOrder": 33
+    "image": "assets/menu/items/DIP04.webp",
+    "sortOrder": 34
   },
   {
-    "id": "DIP04",
-    "menuCode": "DIP04",
+    "id": "DIP05",
+    "menuCode": "DIP05",
     "categoryCode": "DIP",
     "subgroupCode": null,
     "names": {
@@ -1066,12 +1099,12 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": "assets/menu/items/DIP04.webp",
-    "sortOrder": 34
+    "image": "assets/menu/items/DIP05.webp",
+    "sortOrder": 35
   },
   {
-    "id": "DIP05",
-    "menuCode": "DIP05",
+    "id": "DIP06",
+    "menuCode": "DIP06",
     "categoryCode": "DIP",
     "subgroupCode": null,
     "names": {
@@ -1087,31 +1120,8 @@ window.MENU_ITEMS = [
       "EGG",
       "GLU",
       "MUS",
-      "SOY"
-    ],
-    "allergenStatus": "derived",
-    "dietaryTags": [],
-    "image": "assets/menu/items/DIP05.webp",
-    "sortOrder": 35
-  },
-  {
-    "id": "DIP06",
-    "menuCode": "DIP06",
-    "categoryCode": "DIP",
-    "subgroupCode": null,
-    "names": {
-      "ko": "스위트 칠리 소스",
-      "en": "Sweet Chili Dip"
-    },
-    "descriptions": {
-      "ko": "소형 딥 용기",
-      "en": "A classic, mild chili dip featuring a pleasant balance of fruity sweetness and a subtle kick of spice"
-    },
-    "price": 0.9,
-    "allergens": [
-      "GLU",
-      "MOL",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -1136,7 +1146,8 @@ window.MENU_ITEMS = [
       "EGG",
       "GLU",
       "MUS",
-      "SOY"
+      "SOY",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -1160,7 +1171,8 @@ window.MENU_ITEMS = [
     "allergens": [
       "EGG",
       "MIL",
-      "MUS"
+      "MUS",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -1182,7 +1194,8 @@ window.MENU_ITEMS = [
     },
     "price": 0.9,
     "allergens": [
-      "SES"
+      "SES",
+      "SUL"
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
@@ -1195,16 +1208,18 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "팔도 비락식혜 캔 238ml",
-      "en": "Rice Punch Shikhye 238ml"
+      "ko": "팔도 비락식혜 캔 238 ml",
+      "en": "Rice Punch Shikhye 238 ml"
     },
     "descriptions": {
-      "ko": "팔도 비락식혜 캔 238ml",
+      "ko": "팔도 비락식혜 캔 238 ml",
       "en": "A traditional, naturally sweet Korean dessert drink made from malted barley and cooked rice—refreshingly light with tender, soft rice grains at the bottom"
     },
     "price": 3.0,
-    "allergens": [],
-    "allergenStatus": "pending",
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV01.webp",
     "sortOrder": 40
@@ -1215,12 +1230,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "OKF 스파클링 수박 350ml",
-      "en": "OKF Sparkling Water Watermelon 350ml"
+      "ko": "OKF 스파클링 수박 350 ml",
+      "en": "OKF Sparkling Water Watermelon 350 ml"
     },
     "descriptions": {
-      "ko": "OKF 스파클링 수박 350ml",
-      "en": ""
+      "ko": "OKF 스파클링 수박 350 ml",
+      "en": "OKF Sparkling Water Watermelon 350 ml"
     },
     "price": 3.0,
     "allergens": [],
@@ -1235,12 +1250,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "OKF 스파클링 레몬 350ml",
-      "en": "OKF Sparkling Water Lemon 350ml"
+      "ko": "OKF 스파클링 레몬 350 ml",
+      "en": "OKF Sparkling Water Lemon 350 ml"
     },
     "descriptions": {
-      "ko": "OKF 스파클링 레몬 350ml",
-      "en": ""
+      "ko": "OKF 스파클링 레몬 350 ml",
+      "en": "OKF Sparkling Water Lemon 350 ml"
     },
     "price": 3.0,
     "allergens": [],
@@ -1255,12 +1270,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "OKF 스파클링 멜론 350ml",
-      "en": "OKF Sparkling Water Melon 350ml"
+      "ko": "OKF 스파클링 멜론 350 ml",
+      "en": "OKF Sparkling Water Melon 350 ml"
     },
     "descriptions": {
-      "ko": "OKF 스파클링 멜론 350ml",
-      "en": ""
+      "ko": "OKF 스파클링 멜론 350 ml",
+      "en": "OKF Sparkling Water Melon 350 ml"
     },
     "price": 3.0,
     "allergens": [],
@@ -1275,12 +1290,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "OKF 스파클링 딸기 350ml",
-      "en": "OKF Sparkling Water Strawberry 350ml"
+      "ko": "OKF 스파클링 딸기 350 ml",
+      "en": "OKF Sparkling Water Strawberry 350 ml"
     },
     "descriptions": {
-      "ko": "OKF 스파클링 딸기 350ml",
-      "en": ""
+      "ko": "OKF 스파클링 딸기 350 ml",
+      "en": "OKF Sparkling Water Strawberry 350 ml"
     },
     "price": 3.0,
     "allergens": [],
@@ -1295,12 +1310,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "OKF 스파클링 복숭아 350ml",
-      "en": "OKF Sparkling Ice Tea Peach 350ml"
+      "ko": "OKF 스파클링 복숭아 350 ml",
+      "en": "OKF Sparkling Ice Tea Peach 350 ml"
     },
     "descriptions": {
-      "ko": "OKF 스파클링 복숭아 350ml",
-      "en": ""
+      "ko": "OKF 스파클링 복숭아 350 ml",
+      "en": "OKF Sparkling Ice Tea Peach 350 ml"
     },
     "price": 3.0,
     "allergens": [],
@@ -1315,16 +1330,18 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "롯데 밀키스 250ml",
-      "en": "Milkis Yoghurt Soft Drink 250ml"
+      "ko": "롯데 밀키스 250 ml",
+      "en": "Milkis Yoghurt Soft Drink 250 ml"
     },
     "descriptions": {
-      "ko": "롯데 밀키스 250ml",
-      "en": ""
+      "ko": "롯데 밀키스 250 ml",
+      "en": "Milkis Yoghurt Soft Drink 250 ml"
     },
     "price": 3.5,
-    "allergens": [],
-    "allergenStatus": "pending",
+    "allergens": [
+      "MIL"
+    ],
+    "allergenStatus": "derived",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV07.webp",
     "sortOrder": 46
@@ -1335,16 +1352,18 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "롯데 밀키스 바나나맛 250ml",
-      "en": "Milkis Banana & Yoghurt Flavoured Carbonated Soft Drink 250ml"
+      "ko": "롯데 밀키스 바나나맛 250 ml",
+      "en": "Milkis Banana & Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "descriptions": {
-      "ko": "롯데 밀키스 바나나맛 250ml",
-      "en": ""
+      "ko": "롯데 밀키스 바나나맛 250 ml",
+      "en": "Milkis Banana & Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "price": 3.5,
-    "allergens": [],
-    "allergenStatus": "pending",
+    "allergens": [
+      "MIL"
+    ],
+    "allergenStatus": "derived",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV08.webp",
     "sortOrder": 47
@@ -1355,16 +1374,18 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "롯데 밀키스 멜론맛 250ml",
-      "en": "Milkis Melon Yoghurt Flavoured Carbonated Soft Drink 250ml"
+      "ko": "롯데 밀키스 멜론맛 250 ml",
+      "en": "Milkis Melon Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "descriptions": {
-      "ko": "롯데 밀키스 멜론맛 250ml",
-      "en": ""
+      "ko": "롯데 밀키스 멜론맛 250 ml",
+      "en": "Milkis Melon Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "price": 3.5,
-    "allergens": [],
-    "allergenStatus": "pending",
+    "allergens": [
+      "MIL"
+    ],
+    "allergenStatus": "derived",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV09.webp",
     "sortOrder": 48
@@ -1375,16 +1396,18 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "롯데 밀키스 딸기맛 250ml",
-      "en": "Milkis Strawberry Yoghurt Flavoured Carbonated Soft Drink 250ml"
+      "ko": "롯데 밀키스 딸기맛 250 ml",
+      "en": "Milkis Strawberry Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "descriptions": {
-      "ko": "롯데 밀키스 딸기맛 250ml",
-      "en": ""
+      "ko": "롯데 밀키스 딸기맛 250 ml",
+      "en": "Milkis Strawberry Yoghurt Flavoured Carbonated Soft Drink 250 ml"
     },
     "price": 3.5,
-    "allergens": [],
-    "allergenStatus": "pending",
+    "allergens": [
+      "MIL"
+    ],
+    "allergenStatus": "derived",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV10.webp",
     "sortOrder": 49
@@ -1395,12 +1418,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "농심 웰치스 청포도맛 355ml",
-      "en": "Welchs White Grape 355ml"
+      "ko": "농심 웰치스 포도맛 355 ml",
+      "en": "Welchs Grape 355 ml"
     },
     "descriptions": {
-      "ko": "농심 웰치스 청포도맛 355ml",
-      "en": ""
+      "ko": "농심 웰치스 포도맛 355 ml",
+      "en": "Welchs Grape 355 ml"
     },
     "price": 4.5,
     "allergens": [],
@@ -1415,12 +1438,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "농심 웰치스 포도맛 355ml",
-      "en": "Welchs Grape 355ml"
+      "ko": "농심 웰치스 청포도맛 355 ml",
+      "en": "Welchs White Grape 355 ml"
     },
     "descriptions": {
-      "ko": "농심 웰치스 포도맛 355ml",
-      "en": ""
+      "ko": "농심 웰치스 청포도맛 355 ml",
+      "en": "Welchs White Grape 355 ml"
     },
     "price": 4.5,
     "allergens": [],
@@ -1435,12 +1458,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KCAN",
     "names": {
-      "ko": "농심 웰치스 딸기맛 355ml",
-      "en": "Welches Strawberry 355ml"
+      "ko": "농심 웰치스 딸기맛 355 ml",
+      "en": "Welches Strawberry 355 ml"
     },
     "descriptions": {
-      "ko": "농심 웰치스 딸기맛 355ml",
-      "en": ""
+      "ko": "농심 웰치스 딸기맛 355 ml",
+      "en": "Welches Strawberry 355 ml"
     },
     "price": 4.5,
     "allergens": [],
@@ -1455,12 +1478,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 키위에이드 230ml",
-      "en": "ICETALK Kiwi Ade 230ml"
+      "ko": "아이스톡 키위에이드 230 ml",
+      "en": "ICETALK Kiwi Ade 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 키위에이드 230ml",
-      "en": ""
+      "ko": "아이스톡 키위에이드 230 ml",
+      "en": "ICETALK Kiwi Ade 230 ml"
     },
     "price": 5.0,
     "allergens": [],
@@ -1475,12 +1498,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 복숭아 아이스티  230ml",
-      "en": "ICETALK Peach Iced Tea 230ml"
+      "ko": "아이스톡 복숭아 아이스티  230 ml",
+      "en": "ICETALK Peach Iced Tea 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 복숭아 아이스티  230ml",
-      "en": ""
+      "ko": "아이스톡 복숭아 아이스티  230 ml",
+      "en": "ICETALK Peach Iced Tea 230 ml"
     },
     "price": 5.0,
     "allergens": [],
@@ -1495,12 +1518,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 수박에이드 230ml",
-      "en": "ICETALK Watermelon Ade 230ml"
+      "ko": "아이스톡 수박에이드 230 ml",
+      "en": "ICETALK Watermelon Ade 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 수박에이드 230ml",
-      "en": ""
+      "ko": "아이스톡 수박에이드 230 ml",
+      "en": "ICETALK Watermelon Ade 230 ml"
     },
     "price": 5.0,
     "allergens": [],
@@ -1515,12 +1538,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 청포도에이드 230ml",
-      "en": "ICETALK Green Grape Ade 230ml"
+      "ko": "아이스톡 청포도에이드 230 ml",
+      "en": "ICETALK Green Grape Ade 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 청포도에이드 230ml",
-      "en": ""
+      "ko": "아이스톡 청포도에이드 230 ml",
+      "en": "ICETALK Green Grape Ade 230 ml"
     },
     "price": 5.0,
     "allergens": [],
@@ -1535,17 +1558,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 레몬에이드 제로 슈가 230ml",
-      "en": "ICETALK Lemon Ade Zero 230ml"
+      "ko": "아이스톡 레몬에이드 제로 슈가 230 ml",
+      "en": "ICETALK Lemon Ade Zero 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 레몬에이드 제로 슈가 230ml",
-      "en": ""
+      "ko": "아이스톡 레몬에이드 제로 슈가 230 ml",
+      "en": "ICETALK Lemon Ade Zero 230 ml"
     },
     "price": 5.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV18.webp",
     "sortOrder": 57
   },
@@ -1555,17 +1580,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "KPCH",
     "names": {
-      "ko": "아이스톡 복숭아 아이스티 제로 슈가 230ml",
-      "en": "ICETALK Peach Iced Tea Zero 230ml"
+      "ko": "아이스톡 복숭아 아이스티 제로 슈가 230 ml",
+      "en": "ICETALK Peach Iced Tea Zero 230 ml"
     },
     "descriptions": {
-      "ko": "아이스톡 복숭아 아이스티 제로 슈가 230ml",
-      "en": ""
+      "ko": "아이스톡 복숭아 아이스티 제로 슈가 230 ml",
+      "en": "ICETALK Peach Iced Tea Zero 230 ml"
     },
     "price": 5.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV19.webp",
     "sortOrder": 58
   },
@@ -1575,12 +1602,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "코카콜라 오리지날 330ml",
-      "en": "Coca Cola Original 330ml"
+      "ko": "코카콜라 오리지날 330 ml",
+      "en": "Coca Cola Original 330 ml"
     },
     "descriptions": {
-      "ko": "코카콜라 오리지날 330ml",
-      "en": ""
+      "ko": "코카콜라 오리지날 330 ml",
+      "en": "Coca Cola Original 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1595,12 +1622,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "코카콜라 라이트 330ml",
-      "en": "Coca Cola Light 330ml"
+      "ko": "코카콜라 라이트 330 ml",
+      "en": "Coca Cola Light 330 ml"
     },
     "descriptions": {
-      "ko": "코카콜라 라이트 330ml",
-      "en": ""
+      "ko": "코카콜라 라이트 330 ml",
+      "en": "Coca Cola Light 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1615,17 +1642,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "코카콜라 제로 330ml",
-      "en": "Coca Cola Zero 330ml"
+      "ko": "코카콜라 제로 330 ml",
+      "en": "Coca Cola Zero 330 ml"
     },
     "descriptions": {
-      "ko": "코카콜라 제로 330ml",
-      "en": ""
+      "ko": "코카콜라 제로 330 ml",
+      "en": "Coca Cola Zero 330 ml"
     },
     "price": 2.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV22.webp",
     "sortOrder": 61
   },
@@ -1635,12 +1664,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "펩시 트위스트 레몬 330ml",
-      "en": "Pepsi Twist Cola with Lemon 330ml"
+      "ko": "펩시 트위스트 레몬 330 ml",
+      "en": "Pepsi Twist Cola with Lemon 330 ml"
     },
     "descriptions": {
-      "ko": "펩시 트위스트 레몬 330ml",
-      "en": ""
+      "ko": "펩시 트위스트 레몬 330 ml",
+      "en": "Pepsi Twist Cola with Lemon 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1655,17 +1684,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "펩시 트위스트 레몬 제로 슈가 330ml",
-      "en": "Pepsi Twist Cola lemon Sugar Free 330ml"
+      "ko": "펩시 트위스트 레몬 제로 슈가 330 ml",
+      "en": "Pepsi Twist Cola lemon Sugar Free 330 ml"
     },
     "descriptions": {
-      "ko": "펩시 트위스트 레몬 제로 슈가 330ml",
-      "en": ""
+      "ko": "펩시 트위스트 레몬 제로 슈가 330 ml",
+      "en": "Pepsi Twist Cola lemon Sugar Free 330 ml"
     },
     "price": 2.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV24.webp",
     "sortOrder": 63
   },
@@ -1675,12 +1706,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "환타 레몬에이드 330ml",
-      "en": "Fanta Lemonade Carbonated 330ml"
+      "ko": "환타 레몬에이드 330 ml",
+      "en": "Fanta Lemonade Carbonated 330 ml"
     },
     "descriptions": {
-      "ko": "환타 레몬에이드 330ml",
-      "en": ""
+      "ko": "환타 레몬에이드 330 ml",
+      "en": "Fanta Lemonade Carbonated 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1695,12 +1726,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "환타 오렌지에이드 330ml",
-      "en": "Fanta Orangeade Carbonated 330ml"
+      "ko": "환타 오렌지에이드 330 ml",
+      "en": "Fanta Orangeade Carbonated 330 ml"
     },
     "descriptions": {
-      "ko": "환타 오렌지에이드 330ml",
-      "en": ""
+      "ko": "환타 오렌지에이드 330 ml",
+      "en": "Fanta Orangeade Carbonated 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1716,11 +1747,11 @@ window.MENU_ITEMS = [
     "subgroupCode": "SOFT",
     "names": {
       "ko": "스프라이트 330nl",
-      "en": "Sprite Lemon Lime 330ml"
+      "en": "Sprite Lemon Lime 330 ml"
     },
     "descriptions": {
       "ko": "스프라이트 330nl",
-      "en": ""
+      "en": "Sprite Lemon Lime 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1735,17 +1766,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "스프라이트 제로 슈가 330ml",
-      "en": "Sprite Lemon Lime Zero Sugar 330ml"
+      "ko": "스프라이트 제로 슈가 330 ml",
+      "en": "Sprite Lemon Lime Zero Sugar 330 ml"
     },
     "descriptions": {
-      "ko": "스프라이트 제로 슈가 330ml",
-      "en": ""
+      "ko": "스프라이트 제로 슈가 330 ml",
+      "en": "Sprite Lemon Lime Zero Sugar 330 ml"
     },
     "price": 2.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV28.webp",
     "sortOrder": 67
   },
@@ -1755,12 +1788,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 자몽 330ml",
-      "en": "Schweppes Pink Grapefruit 330ml"
+      "ko": "슈웹스 진저에일 330 ml",
+      "en": "Schweppes Ginger Ale 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 자몽 330ml",
-      "en": ""
+      "ko": "슈웹스 진저에일 330 ml",
+      "en": "Schweppes Ginger Ale 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1775,12 +1808,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 석류 330ml",
-      "en": "Schweppes Pomegranate 330ml"
+      "ko": "슈웹스 자몽 330 ml",
+      "en": "Schweppes Pink Grapefruit 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 석류 330ml",
-      "en": ""
+      "ko": "슈웹스 자몽 330 ml",
+      "en": "Schweppes Pink Grapefruit 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1795,12 +1828,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 오렌지에이드 제로 슈가 330ml",
-      "en": "Schweppes Orangeade Sugar Free 330ml"
+      "ko": "슈웹스 석류 330 ml",
+      "en": "Schweppes Pomegranate 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 오렌지에이드 제로 슈가 330ml",
-      "en": ""
+      "ko": "슈웹스 석류 330 ml",
+      "en": "Schweppes Pomegranate 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1815,17 +1848,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 레몬 제로 슈가 330ml",
-      "en": "Schweppes Lemon Soda Zero Sugar 330ml"
+      "ko": "슈웹스 오렌지에이드 제로 슈가 330 ml",
+      "en": "Schweppes Orangeade Sugar Free 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 레몬 제로 슈가 330ml",
-      "en": ""
+      "ko": "슈웹스 오렌지에이드 제로 슈가 330 ml",
+      "en": "Schweppes Orangeade Sugar Free 330 ml"
     },
     "price": 2.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV32.webp",
     "sortOrder": 71
   },
@@ -1835,17 +1870,19 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 진저에일 330ml",
-      "en": "Schweppes Ginger Ale 330ml"
+      "ko": "슈웹스 레몬 제로 슈가 330 ml",
+      "en": "Schweppes Lemon Soda Zero Sugar 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 진저에일 330ml",
-      "en": ""
+      "ko": "슈웹스 레몬 제로 슈가 330 ml",
+      "en": "Schweppes Lemon Soda Zero Sugar 330 ml"
     },
     "price": 2.0,
     "allergens": [],
     "allergenStatus": "pending",
-    "dietaryTags": [],
+    "dietaryTags": [
+      "sugar_free"
+    ],
     "image": "assets/menu/items/BEV33.webp",
     "sortOrder": 72
   },
@@ -1855,12 +1892,12 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "슈웹스 탄산수 330ml",
-      "en": "Schweppes Soda Water 330ml"
+      "ko": "슈웹스 탄산수 330 ml",
+      "en": "Schweppes Soda Water 330 ml"
     },
     "descriptions": {
-      "ko": "슈웹스 탄산수 330ml",
-      "en": ""
+      "ko": "슈웹스 탄산수 330 ml",
+      "en": "Schweppes Soda Water 330 ml"
     },
     "price": 2.0,
     "allergens": [],
@@ -1875,19 +1912,485 @@ window.MENU_ITEMS = [
     "categoryCode": "BEV",
     "subgroupCode": "SOFT",
     "names": {
-      "ko": "생수 500ml",
-      "en": "Water 500ml"
+      "ko": "생수 500 ml",
+      "en": "Water 500 ml"
     },
     "descriptions": {
-      "ko": "생수 500ml",
-      "en": ""
+      "ko": "생수 500 ml",
+      "en": "Water 500 ml"
     },
-    "price": 0.6,
+    "price": 0.5,
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
     "image": "assets/menu/items/BEV35.webp",
     "sortOrder": 74
+  },
+  {
+    "id": "BEV36",
+    "menuCode": "BEV36",
+    "categoryCode": "BEV",
+    "subgroupCode": "SOFT",
+    "names": {
+      "ko": "얼음컵 500 ml",
+      "en": "Ice Cup 500 ml"
+    },
+    "descriptions": {
+      "ko": "얼음컵 500 ml",
+      "en": "Ice Cup 500 ml"
+    },
+    "price": 0.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 75
+  },
+  {
+    "id": "ALC01",
+    "menuCode": "ALC01",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJD",
+    "names": {
+      "ko": "진로 참이슬 후레쉬 350 ml",
+      "en": "JINRO Chamisul Fresh 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 참이슬 후레쉬 350 ml",
+      "en": "World’s No. 1 Soju Brand"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 76
+  },
+  {
+    "id": "ALC02",
+    "menuCode": "ALC02",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJD",
+    "names": {
+      "ko": "진로 이즈 백 360 ml",
+      "en": "JINRO Is Back 360 ml"
+    },
+    "descriptions": {
+      "ko": "진로 이즈 백 360 ml",
+      "en": "Original Classic Korean Soju Taste"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 77
+  },
+  {
+    "id": "ALC03",
+    "menuCode": "ALC03",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJD",
+    "names": {
+      "ko": "진로 일품 375 ml",
+      "en": "JINRO Ilpoom 375 ml"
+    },
+    "descriptions": {
+      "ko": "진로 일품 375 ml",
+      "en": "Premium Aged Soju with Smooth Finish"
+    },
+    "price": 22.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 78
+  },
+  {
+    "id": "ALC04",
+    "menuCode": "ALC04",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 청포도에 이슬 350 ml",
+      "en": "JINRO Green Grape Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 청포도에 이슬 350 ml",
+      "en": "Sweet Fruity Korean Spirit"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 79
+  },
+  {
+    "id": "ALC05",
+    "menuCode": "ALC05",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 자몽에 이슬 350 ml",
+      "en": "JINRO Grapefruit Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 자몽에 이슬 350 ml",
+      "en": "Refreshing Korean Citrus Flavor"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 80
+  },
+  {
+    "id": "ALC06",
+    "menuCode": "ALC06",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 딸기에 이슬 350 ml",
+      "en": "JINRO Strawberry Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 딸기에 이슬 350 ml",
+      "en": "Rich Fruity Korean Drink"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 81
+  },
+  {
+    "id": "ALC07",
+    "menuCode": "ALC07",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 자두에 이슬 350 ml",
+      "en": "JINRO Plum Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 자두에 이슬 350 ml",
+      "en": "Smooth, Sweet and Authentic Taste"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 82
+  },
+  {
+    "id": "ALC08",
+    "menuCode": "ALC08",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 복숭아에 이슬 350 ml",
+      "en": "JINRO Peach Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 복숭아에 이슬 350 ml",
+      "en": "Juicy, Sweet and Smooth Flavor"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 83
+  },
+  {
+    "id": "ALC09",
+    "menuCode": "ALC09",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 레몬에 이슬 350 ml",
+      "en": "JINRO Lemon Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 레몬에 이슬 350 ml",
+      "en": "Crisp and Refreshing Citrus Taste"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 84
+  },
+  {
+    "id": "ALC10",
+    "menuCode": "ALC10",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "진로 멜론에 이슬 350 ml",
+      "en": "JINRO Melon Soju 350 ml"
+    },
+    "descriptions": {
+      "ko": "진로 멜론에 이슬 350 ml",
+      "en": "Delicate Melon Essence and Pleasant Sweetness"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 85
+  },
+  {
+    "id": "ALC11",
+    "menuCode": "ALC11",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJD",
+    "names": {
+      "ko": "롯데 새로 375 ml",
+      "en": "LOTTE Saero Soju 375 ml"
+    },
+    "descriptions": {
+      "ko": "롯데 새로 375 ml",
+      "en": "A clean and smooth-tasting soju with zero sugar"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [
+      "sugar_free"
+    ],
+    "image": null,
+    "sortOrder": 86
+  },
+  {
+    "id": "ALC12",
+    "menuCode": "ALC12",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "롯데 새로 살구 375 ml",
+      "en": "LOTTE Saero Soju Apricot 375 ml"
+    },
+    "descriptions": {
+      "ko": "롯데 새로 살구 375 ml",
+      "en": "Refreshing as handpicked apricot, clean with zero sugar"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [
+      "sugar_free"
+    ],
+    "image": null,
+    "sortOrder": 87
+  },
+  {
+    "id": "ALC13",
+    "menuCode": "ALC13",
+    "categoryCode": "ALC",
+    "subgroupCode": "KSJF",
+    "names": {
+      "ko": "롯데 새로 리치 375 ml",
+      "en": "LOTTE Saero Soju Lychee 375 ml"
+    },
+    "descriptions": {
+      "ko": "롯데 새로 리치 375 ml",
+      "en": "Boasting a clean and smooth taste with zero sugar"
+    },
+    "price": 8.5,
+    "allergens": [],
+    "allergenStatus": "pending",
+    "dietaryTags": [
+      "sugar_free"
+    ],
+    "image": null,
+    "sortOrder": 88
+  },
+  {
+    "id": "ALC14",
+    "menuCode": "ALC14",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "픽스 헬라스 라거 330 ml",
+      "en": "Fix Hellas Beer Lager Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "픽스 헬라스 라거 330 ml",
+      "en": "Fix Hellas Beer Lager Can 330 ml"
+    },
+    "price": 2.5,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 89
+  },
+  {
+    "id": "ALC15",
+    "menuCode": "ALC15",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "알파 라거 330 ml",
+      "en": "Alpha Beer Lager Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "알파 라거 330 ml",
+      "en": "Alpha Beer Lager Can 330 ml"
+    },
+    "price": 2.5,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 90
+  },
+  {
+    "id": "ALC16",
+    "menuCode": "ALC16",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "미토스 라거 330 ml",
+      "en": "Mythos Beer Lager Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "미토스 라거 330 ml",
+      "en": "Mythos Beer Lager Can 330 ml"
+    },
+    "price": 2.5,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 91
+  },
+  {
+    "id": "ALC17",
+    "menuCode": "ALC17",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "님피 라거 330 ml",
+      "en": "Nymfi Beer Lager Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "님피 라거 330 ml",
+      "en": "Nymfi Beer Lager Can 330 ml"
+    },
+    "price": 4.0,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 92
+  },
+  {
+    "id": "ALC18",
+    "menuCode": "ALC18",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "마모스 필스너 330 ml",
+      "en": "Mamos Beer Pilsner Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "마모스 필스너 330 ml",
+      "en": "Mamos Beer Pilsner Can 330 ml"
+    },
+    "price": 4.0,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 93
+  },
+  {
+    "id": "ALC19",
+    "menuCode": "ALC19",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "하이네켄 라거 330 ml",
+      "en": "Heineken Beer Lager Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "하이네켄 라거 330 ml",
+      "en": "Heineken Beer Lager Can 330 ml"
+    },
+    "price": 4.0,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [],
+    "image": null,
+    "sortOrder": 94
+  },
+  {
+    "id": "ALC20",
+    "menuCode": "ALC20",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "픽스 무알콜 330 ml",
+      "en": "Fix Hellas Beer Alcohol Free Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "픽스 무알콜 330 ml",
+      "en": "Fix Hellas Beer Alcohol Free Can 330 ml"
+    },
+    "price": 2.5,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [
+      "alcohol_free"
+    ],
+    "image": null,
+    "sortOrder": 95
+  },
+  {
+    "id": "ALC21",
+    "menuCode": "ALC21",
+    "categoryCode": "ALC",
+    "subgroupCode": "BEER",
+    "names": {
+      "ko": "하이네켄 무알콜 330 ml",
+      "en": "Heineken Non-Alcoholic Beer Can 330 ml"
+    },
+    "descriptions": {
+      "ko": "하이네켄 무알콜 330 ml",
+      "en": "Heineken Non-Alcoholic Beer Can 330 ml"
+    },
+    "price": 4.0,
+    "allergens": [
+      "GLU"
+    ],
+    "allergenStatus": "derived",
+    "dietaryTags": [
+      "alcohol_free"
+    ],
+    "image": null,
+    "sortOrder": 96
   }
 ];
 window.DIP = window.MENU_ITEMS.filter((item) => item.categoryCode === "DIP");

@@ -77,7 +77,7 @@ html.js noscript { display: none; }
 .menu-tag.is-allergen { background: var(--color-surface-soft); color: var(--color-accent-text); }
 .menu-description { margin: 0.35rem 0 0; color: var(--color-muted); font-size: 0.92rem; line-height: 1.55; }
 .item-price { margin: 0.55rem 0 0; color: var(--color-accent-text); font-family: var(--font-numbers); font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 700; }
-.menu-card-image, .menu-card-placeholder, .photo-placeholder { position: relative; display: grid; width: 100%; aspect-ratio: 16 / 9; place-items: center; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-card); }
+.menu-card-image, .menu-card-placeholder, .photo-placeholder { position: relative; display: grid; width: 100%; aspect-ratio: 4 / 3; place-items: center; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-card); }
 .menu-card-image { display: block; color: var(--color-ink); object-fit: cover; background: var(--color-surface); }
 .photo-placeholder { padding: 0.45rem; background: var(--color-placeholder); color: var(--color-muted); font-size: 0.78rem; text-align: center; }
 .menu-card-placeholder { padding: 0.45rem; color: var(--color-muted); font-size: 0.74rem; text-align: center; }
