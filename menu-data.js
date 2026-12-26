@@ -1943,7 +1943,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/BEV36.webp",
     "sortOrder": 75
   },
   {
@@ -1963,7 +1963,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC01.webp",
     "sortOrder": 76
   },
   {
@@ -1983,7 +1983,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC02.webp",
     "sortOrder": 77
   },
   {
@@ -2003,7 +2003,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC03.webp",
     "sortOrder": 78
   },
   {
@@ -2023,7 +2023,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC04.webp",
     "sortOrder": 79
   },
   {
@@ -2043,7 +2043,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC05.webp",
     "sortOrder": 80
   },
   {
@@ -2063,7 +2063,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC06.webp",
     "sortOrder": 81
   },
   {
@@ -2083,7 +2083,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC07.webp",
     "sortOrder": 82
   },
   {
@@ -2103,7 +2103,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC08.webp",
     "sortOrder": 83
   },
   {
@@ -2123,7 +2123,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC09.webp",
     "sortOrder": 84
   },
   {
@@ -2143,7 +2143,7 @@ window.MENU_ITEMS = [
     "allergens": [],
     "allergenStatus": "pending",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC10.webp",
     "sortOrder": 85
   },
   {
@@ -2165,7 +2165,7 @@ window.MENU_ITEMS = [
     "dietaryTags": [
       "sugar_free"
     ],
-    "image": null,
+    "image": "assets/menu/items/ALC11.webp",
     "sortOrder": 86
   },
   {
@@ -2187,7 +2187,7 @@ window.MENU_ITEMS = [
     "dietaryTags": [
       "sugar_free"
     ],
-    "image": null,
+    "image": "assets/menu/items/ALC12.webp",
     "sortOrder": 87
   },
   {
@@ -2209,7 +2209,7 @@ window.MENU_ITEMS = [
     "dietaryTags": [
       "sugar_free"
     ],
-    "image": null,
+    "image": "assets/menu/items/ALC13.webp",
     "sortOrder": 88
   },
   {
@@ -2231,7 +2231,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC14.webp",
     "sortOrder": 89
   },
   {
@@ -2253,7 +2253,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC15.webp",
     "sortOrder": 90
   },
   {
@@ -2275,7 +2275,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC16.webp",
     "sortOrder": 91
   },
   {
@@ -2297,7 +2297,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC17.webp",
     "sortOrder": 92
   },
   {
@@ -2319,7 +2319,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC18.webp",
     "sortOrder": 93
   },
   {
@@ -2341,7 +2341,7 @@ window.MENU_ITEMS = [
     ],
     "allergenStatus": "derived",
     "dietaryTags": [],
-    "image": null,
+    "image": "assets/menu/items/ALC19.webp",
     "sortOrder": 94
   },
   {
@@ -2365,7 +2365,7 @@ window.MENU_ITEMS = [
     "dietaryTags": [
       "alcohol_free"
     ],
-    "image": null,
+    "image": "assets/menu/items/ALC20.webp",
     "sortOrder": 95
   },
   {
@@ -2389,7 +2389,7 @@ window.MENU_ITEMS = [
     "dietaryTags": [
       "alcohol_free"
     ],
-    "image": null,
+    "image": "assets/menu/items/ALC21.webp",
     "sortOrder": 96
   }
 ];
